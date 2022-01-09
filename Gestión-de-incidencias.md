@@ -1,0 +1,5 @@
+## Herramientas para Gestionar las incidencias
+La gestión de incidencia se administra a través de tareas de GitHub. En concreto, en el apartado de issues del repositorio Decide Navachica se podrán crear y visualizar las incidencias generadas por los diferentes subsistemas. Por otro lado, todos los problemas ocasionados por las incidencias se podrán comunicar a través del grupo de Whatsapp de Decide Navachica o acordando una reunión en el canal de Decide Navachica de Discord.
+
+## Gestión de incidencias 
+Las incidencias se generan cuando algún miembro del equipo encuentra un error en el código, un problema dentro de la documentación o necesita soporte o ayuda. Este será comunicado al equipo a través del grupo de Whatsapp Decide Navachica y se hará uso del apartado de issues del repositorio, que en caso de que la incidencia afecte a un miembro en concreto se le podrá asignar directamente a ese miembro, o se asignará en la siguiente Reunión.
