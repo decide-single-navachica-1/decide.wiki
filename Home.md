@@ -1,8 +1,8 @@
-# Grupo 3 Single Decide
+# Grupo Single Navachica 1 Decide
 
-Este repositorio pertenece al Grupo 3 de Veleta del proyecto Decide, en el que se hemos pasado a formar una organización de Single.
+Este repositorio pertenece al Grupo Single Navachica 1 del proyecto Decide (anteriormente Grupo 3 de de Veleta-Full) en el que se hemos pasado a formar una organización de Single.
 
-## Decide-Single-3
+## Decide-Single-Navachica-1
 
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y Gestión de la Configuración
@@ -10,14 +10,14 @@ Este repositorio pertenece al Grupo 3 de Veleta del proyecto Decide, en el que s
 
 ## Miembros del equipo
 
-| Miembro | Implicación |
-| --- | --- |
-| Francisco Javier Beltrán Rabadán | [1-10] |
-| Pablo Colmenero Capote | [1-10] |
-| Javier Hidalgo Rodríguez | [1-10] |
-| Ignacio José Rodríguez Flores | [1-10] |
-| José María López Serrano | [1-10] |
-| Guillermo López Rosado | [1-10] |
+| Miembro | Implicación | Funcionalidades |
+| --- | --- | --- |
+| Francisco Javier Beltrán Rabadán | Total | Desarrollar estadísticas sobre votaciones |
+| Pablo Colmenero Capote | Total | Desarrollar estadísticas sobre votaciones |
+| Javier Hidalgo Rodríguez | Total | Pintado de gráficas y estudio de datos |
+| Ignacio José Rodríguez Flores | Total | Pintado de gráficas y estudio de datos |
+| José María López Serrano | No presentado | Exportación de censo |
+| Guillermo López Rosado | No presentado | Exportación de censo |
 
 ## Integración de los repositorios
 
